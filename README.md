@@ -1,5 +1,7 @@
 ## I BUILD STUFF....
 
+Senior Software Engineer [@Flipkart](https://github.com/flipkart) , working on recommendations used 30M+ people daily
+
 🚀 [INFRA PILOT](https://github.com/manwindersingh1712/infra_pilot/)
 
 📝 [MANU-SCRIPT](https://github.com/manwindersingh1712/manu-lang)
