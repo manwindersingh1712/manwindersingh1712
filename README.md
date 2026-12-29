@@ -14,5 +14,5 @@ Senior Software Engineer [@Flipkart](https://github.com/flipkart) , working on r
 
 OpenSource Contributions 
 
-[Qlawkus](https://github.com/omatheusmesmo/Qlawkus)
+🍊 [Qlawkus](https://github.com/omatheusmesmo/Qlawkus)
 
