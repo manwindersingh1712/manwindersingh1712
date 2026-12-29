@@ -16,3 +16,8 @@ OpenSource Contributions
 
 🍊 [Qlawkus](https://github.com/omatheusmesmo/Qlawkus)
 
+[International Organisation of Software Developers](https://github.com/IOSD)
+
+[GSE Solution](https://github.com/GSE-Solution)
+
+[GTBIT](https://github.com/GTBIT-Students)
